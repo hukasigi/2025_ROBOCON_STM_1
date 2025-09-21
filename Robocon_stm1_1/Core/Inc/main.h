@@ -65,6 +65,8 @@ void Error_Handler(void);
 #define PWM3_GPIO_Port GPIOA
 #define VCP_TX_Pin GPIO_PIN_2
 #define VCP_TX_GPIO_Port GPIOA
+#define VCP_RX_Pin GPIO_PIN_3
+#define VCP_RX_GPIO_Port GPIOA
 #define PWM4_Pin GPIO_PIN_4
 #define PWM4_GPIO_Port GPIOA
 #define DIR4_Pin GPIO_PIN_5
@@ -85,8 +87,6 @@ void Error_Handler(void);
 #define SWDIO_GPIO_Port GPIOA
 #define SWCLK_Pin GPIO_PIN_14
 #define SWCLK_GPIO_Port GPIOA
-#define VCP_RX_Pin GPIO_PIN_15
-#define VCP_RX_GPIO_Port GPIOA
 #define DIR3_Pin GPIO_PIN_3
 #define DIR3_GPIO_Port GPIOB
 #define DIR5_Pin GPIO_PIN_4
